@@ -1,0 +1,6 @@
+[
+    { "include": ["<bits/chrono.h>", "private", "<chrono>", "public"] },
+    { "include": ["\"gmock/gmock.h\"", "private", "<gmock/gmock.h>", "public"] },
+    { "include": ["\"gtest/gtest.h\"", "private", "<gtest/gtest.h>", "public"] },
+    { "include": ["<bits/types/sig_atomic_t.h>", "private", "<signal.h>", "public"] },
+]

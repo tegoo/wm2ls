@@ -1,0 +1,23 @@
+---
+BasedOnStyle: LLVM
+IndentWidth: 4
+---
+Language: Cpp
+ColumnLimit: 100
+BreakBeforeBraces: Custom
+BraceWrapping:
+    AfterFunction: true
+InsertNewlineAtEOF: true
+MaxEmptyLinesToKeep: 1
+IncludeBlocks: Regroup
+IncludeCategories:
+    - Regex: '^"'
+      Priority: 1
+    - Regex: '^<wm2ls/'
+      Priority: 2
+    - Regex: '^<xcb/'
+      Priority: 3
+    - Regex: '^<'
+      Priority: 4
+ConstructorInitializerAllOnOneLineOrOnePerLine: true
+...
