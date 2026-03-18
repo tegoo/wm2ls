@@ -137,4 +137,6 @@ function(wm2ls_add_executable NAME)
         )
         gtest_discover_tests(${NAME}-test)
     endif()
+
+    install(TARGETS ${NAME})
 endfunction()
